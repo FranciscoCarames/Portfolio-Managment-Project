@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "deploy": {
+    "startCommand": "streamlit run streamlit_app.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true"
+  }
+}
